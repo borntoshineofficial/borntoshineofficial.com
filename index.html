@@ -28,10 +28,26 @@
   "priceRange": "€€"
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Comment se déroule le coaching ?","acceptedAnswer":{"@type":"Answer","text":"Les séances ont lieu en visioconférence, en individuel, à ton rythme. Tout commence par une séance découverte gratuite de 30 minutes, sans engagement."}},
+{"@type":"Question","name":"Le coaching sport est-il adapté au lipoedème ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Melissa vit elle-même avec le lipoedème et adapte chaque séance à ton corps. Le coaching ne remplace pas un suivi médical."}},
+{"@type":"Question","name":"Je ne suis pas sportive du tout, est-ce pour moi ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Il n'y a pas de niveau à avoir ni de corps parfait à atteindre : on part de là où tu es."}},
+{"@type":"Question","name":"Comment recevoir l'e-book sur le lipœdème ?","acceptedAnswer":{"@type":"Answer","text":"L'e-book est un guide PDF vendu 24,90 € sur Payhip. Il est envoyé par e-mail immédiatement après le paiement."}},
+{"@type":"Question","name":"Comment contacter Melissa ?","acceptedAnswer":{"@type":"Answer","text":"Via le formulaire du site, par e-mail à carillo.melissa@gmail.com ou sur Instagram @melissacarillo."}}
+]}
+</script>
+<link rel="preload" href="fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dm-sans-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300;font-display:swap;src:url(fonts/cormorant-garamond-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300;font-display:swap;src:url(fonts/cormorant-garamond-latin-300-italic.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:300;font-display:swap;src:url(fonts/dm-sans-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/dm-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/dm-sans-latin-500-normal.woff2) format('woff2')}
 :root {
   --terra: #A85540;
   --terra-light: #C17B4A;
@@ -40,7 +56,7 @@
   --cream: #FDFAF6;
   --dark: #1A110D;
   --mid: #7A5C4A;
-  --soft: #A08070;
+  --soft: #85665A;
   --light: #E8D8CC;
   --white: #FFFFFF;
   --gold: #C9A06A;
@@ -238,7 +254,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .cta-grande-bg{position:absolute;inset:0;background:var(--dark) center/cover no-repeat}
 .cta-grande-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(26,17,13,0.85) 0%,rgba(168,85,64,0.4) 100%)}
 .cta-grande-content{position:relative;z-index:1;padding:0 5vw;max-width:680px}
-.cta-grande-kicker{font-size:0.6rem;letter-spacing:0.35em;text-transform:uppercase;color:rgba(245,237,228,0.45);margin-bottom:1.5rem;display:block;font-weight:400}
+.cta-grande-kicker{font-size:0.6rem;letter-spacing:0.35em;text-transform:uppercase;color:rgba(245,237,228,0.65);margin-bottom:1.5rem;display:block;font-weight:400}
 .cta-grande-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4.5vw,3.8rem);font-weight:300;color:var(--white);line-height:1.1;margin-bottom:1rem;letter-spacing:-0.01em}
 .cta-grande-title em{font-style:italic;color:var(--nude)}
 .cta-grande-body{font-size:0.92rem;color:rgba(245,237,228,0.65);line-height:1.85;margin-bottom:2.5rem;font-weight:300}
@@ -266,19 +282,57 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 footer{background:var(--dark);padding:5rem 5vw 2.5rem}
 .footer-top{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:3rem;margin-bottom:4rem}
 .footer-brand-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--nude);margin-bottom:0.8rem;display:block}
-.footer-tagline{font-size:0.83rem;color:rgba(245,237,228,0.4);line-height:1.8;font-weight:300;max-width:240px;margin-bottom:1.5rem}
+.footer-tagline{font-size:0.83rem;color:rgba(245,237,228,0.65);line-height:1.8;font-weight:300;max-width:240px;margin-bottom:1.5rem}
 .footer-social{display:flex;gap:1rem}
 .footer-social a{width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;color:rgba(245,237,228,0.4);font-size:0.7rem;text-decoration:none;transition:all 0.25s}
 .footer-social a:hover{border-color:var(--terra);color:var(--terra)}
-.footer-col-title{font-size:0.58rem;letter-spacing:0.3em;text-transform:uppercase;color:rgba(245,237,228,0.25);margin-bottom:1.2rem;font-weight:400;display:block}
+.footer-col-title{font-size:0.58rem;letter-spacing:0.3em;text-transform:uppercase;color:rgba(245,237,228,0.5);margin-bottom:1.2rem;font-weight:400;display:block}
 .footer-links{list-style:none;display:flex;flex-direction:column;gap:0.7rem}
-.footer-links a{font-size:0.85rem;color:rgba(245,237,228,0.45);text-decoration:none;font-weight:300;transition:color 0.25s}
+.footer-links a{font-size:0.85rem;color:rgba(245,237,228,0.65);text-decoration:none;font-weight:300;transition:color 0.25s}
 .footer-links a:hover{color:var(--nude)}
 .footer-bottom{border-top:1px solid rgba(255,255,255,0.06);padding-top:2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
-.footer-copy{font-size:0.68rem;color:rgba(245,237,228,0.2);font-weight:300}
+.footer-copy{font-size:0.68rem;color:rgba(245,237,228,0.55);font-weight:300}
 .footer-legal{display:flex;gap:2rem}
-.footer-legal a{font-size:0.68rem;color:rgba(245,237,228,0.2);text-decoration:none;transition:color 0.25s}
+.footer-legal a{font-size:0.68rem;color:rgba(245,237,228,0.55);text-decoration:none;transition:color 0.25s}
 .footer-legal a:hover{color:rgba(245,237,228,0.5)}
+
+/* ── 2026 : accessibilité, images, menu, FAQ ── */
+.skip{position:absolute;left:-999px;top:0;background:var(--terra);color:#fff;padding:.8rem 1.2rem;z-index:200;text-decoration:none}
+.skip:focus{left:0}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+img{display:block;max-width:100%}
+.communaute-card{cursor:default}
+.menu-btn{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px;position:relative}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{content:'';position:absolute;left:11px;width:22px;height:1.5px;background:var(--dark);transition:transform .3s,opacity .3s}
+.menu-btn span{top:21px}.menu-btn span::before{left:0;top:-7px}.menu-btn span::after{left:0;top:7px}
+.menu-btn[aria-expanded=true] span{background:transparent}
+.menu-btn[aria-expanded=true] span::before{transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded=true] span::after{transform:translateY(-7px) rotate(-45deg)}
+.faq{padding:7rem 5vw;background:var(--white);display:grid;grid-template-columns:1fr 1.6fr;gap:6rem;align-items:start}
+.faq details{border-bottom:1px solid var(--light)}
+.faq details:first-of-type{border-top:1px solid var(--light)}
+.faq summary{cursor:pointer;list-style:none;padding:1.4rem 2rem 1.4rem 0;font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--dark);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';position:absolute;right:0;top:1.2rem;color:var(--terra);font-size:1.5rem;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 1.5rem;font-size:.9rem;line-height:1.8;color:var(--mid)}
+.note{font-size:.75rem;color:var(--soft);margin-top:1rem;line-height:1.6}
+.form-status{font-size:.85rem;color:var(--terra);margin-top:1rem;min-height:1.2rem}
+.legal-page{max-width:760px;margin:0 auto;padding:130px 5vw 5rem}
+.legal-page h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:2.4rem;margin-bottom:2rem}
+.legal-page h2{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.4rem;margin:2rem 0 .6rem;color:var(--terra)}
+.legal-page p,.legal-page li{font-size:.92rem;line-height:1.85;color:var(--mid);margin-bottom:.8rem}
+.legal-page ul{padding-left:1.2rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade-up{opacity:1;transform:none;transition:none}*{animation:none!important}}
+@media(max-width:960px){.faq{grid-template-columns:1fr;gap:2rem}}
+@media(max-width:600px){
+  .menu-btn{display:block}
+    .nav-links{position:fixed;top:70px;left:0;right:0;background:var(--cream);flex-direction:column;align-items:flex-start;gap:0;padding:1rem 1.2rem 1.5rem;border-bottom:1px solid var(--light);display:none}
+  .nav-links.open{display:flex}
+  .nav-links li{width:100%}.nav-links a{display:block;padding:.9rem 0;font-size:.85rem}
+  .nav-btn{text-align:center;margin-top:.6rem}
+}
+
 
 /* ── DIVIDER ── */
 .divider{height:1px;background:var(--light)}
@@ -302,7 +356,7 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
 }
 @media(max-width:600px){
   nav{padding:0 1.2rem}
-  .nav-links{display:none}
+  .intro-img-badge{right:.5rem;bottom:-1rem}
   .pillars-grid,.coaching-grid,.processus-steps,.communaute-grid{grid-template-columns:1fr}
   .manifeste{flex-direction:column;gap:1.5rem}
   .manifeste-stats{gap:1.5rem}
@@ -312,20 +366,23 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
 </style>
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
 
 <!-- NAV -->
-<nav id="nav">
+<nav id="nav" aria-label="Navigation principale">
   <a href="#" class="nav-brand">Born <em>to</em> Shine</a>
-  <ul class="nav-links">
+  <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+  <ul class="nav-links" id="navLinks">
     <li><a href="#accueil">Accueil</a></li>
     <li><a href="#apropos">À propos</a></li>
     <li><a href="#coaching">Coaching</a></li>
     <li><a href="#ebook">E-book</a></li>
     <li><a href="#contact">Contact</a></li>
-    <li><a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" class="nav-btn">Commencer</a></li>
+    <li><a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="nav-btn">Commencer</a></li>
   </ul>
 </nav>
 
+<main id="contenu">
 <!-- HERO -->
 <section id="accueil" class="hero" style="margin-top:70px">
   <div class="hero-left">
@@ -342,21 +399,15 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
       Ici, chaque étape compte : on prend soin de son corps, on renforce son esprit, on célèbre ses victoires et on se soutient dans les moments les plus difficiles — parce qu'on brille toujours un peu plus lorsqu'on ne marche plus seule.
     </p>
     <div class="hero-actions">
-      <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" class="btn-main">Je rejoins la communauté</a>
+      <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-main">Je rejoins la communauté</a>
       <a href="#apropos" class="btn-ghost">Découvrir l'histoire de Melissa</a>
     </div>
     <div class="hero-trust" style="position:relative;bottom:auto;left:auto;margin-top:3rem">
-      <div class="hero-trust-faces">
-        <div class="hero-trust-face" style="background:var(--nude-deep)"></div>
-        <div class="hero-trust-face" style="background:var(--light)"></div>
-        <div class="hero-trust-face" style="background:var(--terra);opacity:0.4"></div>
-        <div class="hero-trust-face" style="background:var(--nude)"></div>
-      </div>
       <p class="hero-trust-text"><strong>22 000 femmes</strong> nous ont déjà fait confiance</p>
     </div>
   </div>
   <div class="hero-right">
-    <div class="hero-right-img" style="background-image:url('hero.jpg');background-color:#C4A898"></div>
+    <div class="hero-right-img" role="img" aria-label="Melissa et ses amies riant ensemble sur la plage au coucher du soleil" style="background-image:url('hero.jpg');background-color:#C4A898"></div>
   </div>
 </section>
 
@@ -383,10 +434,10 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
 <!-- INTRO MELISSA -->
 <section class="intro" id="apropos">
   <div class="intro-img-wrap fade-up">
-    <div class="intro-img" style="background-image:url('melissa_portrait.jpg');background-color:#C9A898"></div>
+    <div class="intro-img" role="img" aria-label="Portrait de Melissa Carillo souriante" style="background-image:url('melissa_portrait.jpg');background-color:#C9A898"></div>
     <div class="intro-img-badge">
       <span class="intro-img-badge-num">💛</span>
-      <span class="intro-img-badge-label">Coach certifiée</span>
+      <span class="intro-img-badge-label">Coach sport &amp; mindset</span>
     </div>
   </div>
   <div class="fade-up">
@@ -397,7 +448,7 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
       "Je ne suis pas là pour transformer ton corps. Je suis là pour t'apprendre à vivre en paix avec lui, à le comprendre et à lui redonner la place qu'il mérite."
     </blockquote>
     <p class="section-p">À travers le mouvement et le mindset, mon approche est profondément humaine. Ma mission est de t'aider à retrouver confiance en toi, à te reconnecter à ton corps et à construire une relation plus apaisée avec toi-même. Parce qu'au fond, le plus beau changement n'est pas celui que l'on voit dans le miroir, mais celui que l'on ressent à l'intérieur.</p>
-    <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" class="btn-main" style="margin-top:1rem">On commence l'aventure ensemble</a>
+    <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-main" style="margin-top:1rem">On commence l'aventure ensemble</a>
   </div>
 </section>
 
@@ -406,8 +457,8 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
   <div class="histoire-sticky fade-up">
     <span class="section-kicker">Mon histoire</span>
     <h2 class="section-h">Née pour briller,<br><em>malgré tout.</em></h2>
-    <div class="histoire-img" style="background-image:url('melissa_histoire.jpg');background-color:#C9A898"></div>
-    <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" class="btn-main" style="margin-top:2rem;display:inline-block">Réserver une séance</a>
+    <div class="histoire-img" role="img" aria-label="Melissa sur la plage, robe blanche au vent" style="background-image:url('melissa_histoire.jpg');background-color:#C9A898"></div>
+    <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-main" style="margin-top:2rem;display:inline-block">Réserver une séance</a>
   </div>
   <div class="histoire-body fade-up">
     <p>Il y a des moments dans la vie qui changent tout. Pour moi, ce moment est arrivé le jour où l'on m'a diagnostiqué un lipoedème.</p>
@@ -459,30 +510,30 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
   <div class="communaute-top fade-up">
     <div>
       <span class="section-kicker">La tribu</span>
-      <h2 class="section-h communaute">Elles ont choisi<br><em style="color:var(--nude)">de briller.</em></h2>
+      <h2 class="section-h">Elles ont choisi<br><em style="color:var(--nude)">de briller.</em></h2>
     </div>
     <p class="communaute-desc">Des femmes de tous horizons, toutes unies par la même envie : avancer, se transformer, et briller — à leur façon, à leur rythme. Sans jugement. Jamais.</p>
   </div>
   <div class="communaute-grid fade-up">
-    <div class="communaute-card" style="background-image:url('amalia.jpg');background-color:#B89880">
+    <div class="communaute-card" role="img" aria-label="Amalia" style="background-image:url('amalia.jpg');background-color:#B89880">
       <div class="communaute-card-info">
         <p class="communaute-card-name">Amalia</p>
         <p class="communaute-card-role">Coaching Sportif · Yoga-Pilates</p>
       </div>
     </div>
-    <div class="communaute-card" style="background-image:url('manola.jpg');background-color:#A07868">
+    <div class="communaute-card" role="img" aria-label="Manola" style="background-image:url('manola.jpg');background-color:#A07868">
       <div class="communaute-card-info">
         <p class="communaute-card-name">Manola</p>
         <p class="communaute-card-role">Maquilleuse pro</p>
       </div>
     </div>
-    <div class="communaute-card" style="background-image:url('melanie.jpg');background-color:#906858">
+    <div class="communaute-card" role="img" aria-label="Mélanie" style="background-image:url('melanie.jpg');background-color:#906858">
       <div class="communaute-card-info">
         <p class="communaute-card-name">Mélanie</p>
         <p class="communaute-card-role">Entrepreneuse · Leader MLM</p>
       </div>
     </div>
-    <div class="communaute-card" style="background-image:url('elisa.jpg');background-color:#805848">
+    <div class="communaute-card" role="img" aria-label="Elisa" style="background-image:url('elisa.jpg');background-color:#805848">
       <div class="communaute-card-info">
         <p class="communaute-card-name">Elisa</p>
         <p class="communaute-card-role">Entrepreneuse Nutritionniste</p>
@@ -490,7 +541,7 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
     </div>
   </div>
   <div class="communaute-join fade-up">
-    <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" class="btn-nude">Rejoindre la communauté</a>
+    <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-nude">Rejoindre la communauté</a>
     <p class="communaute-join-text">"On avance tellement mieux ensemble."</p>
   </div>
 </section>
@@ -534,63 +585,19 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
   </div>
 </section>
 
-<!-- TÉMOIGNAGES -->
-<section class="temoignages">
-  <div class="temoignages-header fade-up">
-    <span class="section-kicker">Témoignages</span>
-    <h2 class="section-h">Elles ont choisi de nous<br><em>faire confiance.</em></h2>
+<!-- FAQ -->
+<section class="faq" id="faq" aria-labelledby="h-faq">
+  <div class="fade-up">
+    <span class="section-kicker">Questions fréquentes</span>
+    <h2 class="section-h" id="h-faq">Tu te poses<br><em>des questions ?</em></h2>
+    <p class="section-p">Voici les réponses aux questions qu'on nous pose le plus. Une autre question ? Écris-nous, on lit tout.</p>
   </div>
-  <div class="temoignages-grid fade-up">
-    <div class="temoignage temoignage-featured">
-      <div class="temoignage-stars"><span class="temoignage-star">★</span><span class="temoignage-star">★</span><span class="temoignage-star">★</span><span class="temoignage-star">★</span><span class="temoignage-star">★</span></div>
-      <p class="temoignage-text">"Melissa m'a redonné confiance en moi. En 3 mois j'ai changé mon rapport à mon corps et à ma tête. Born to Shine c'est bien plus qu'un programme — c'est une vraie famille, un endroit où je me sens enfin comprise."</p>
-      <div class="temoignage-author">
-        <div class="temoignage-avatar"></div>
-        <div>
-          <p class="temoignage-name" style="color:var(--white)">Sarah</p>
-          <p class="temoignage-detail">34 ans · Coaching Sport & Mindset</p>
-        </div>
-      </div>
-    </div>
-    <div class="temoignage">
-      <div class="temoignage-stars">
-        <span class="temoignage-star">★</span><span class="temoignage-star">★</span><span class="temoignage-star">★</span><span class="temoignage-star">★</span><span class="temoignage-star">★</span>
-      </div>
-      <p class="temoignage-text">"J'ai enfin trouvé un endroit où je me sens comprise. Les coachings sont incroyables et la communauté est tellement bienveillante !"</p>
-      <div class="temoignage-author">
-        <div class="temoignage-avatar" style="background:#D4C0B0"></div>
-        <div>
-          <p class="temoignage-name">Camille</p>
-          <p class="temoignage-detail">28 ans · Coaching Mindset</p>
-        </div>
-      </div>
-    </div>
-    <div class="temoignage">
-      <div class="temoignage-stars">
-        <span class="temoignage-star">★</span><span class="temoignage-star">★</span><span class="temoignage-star">★</span><span class="temoignage-star">★</span><span class="temoignage-star">★</span>
-      </div>
-      <p class="temoignage-text">"Melissa comprend ce que c'est de vivre avec le lipoedème. Pour la première fois j'ai un coaching qui respecte vraiment mon corps."</p>
-      <div class="temoignage-author">
-        <div class="temoignage-avatar" style="background:#C4A898"></div>
-        <div>
-          <p class="temoignage-name">Marie</p>
-          <p class="temoignage-detail">38 ans · Coaching Sport adapté</p>
-        </div>
-      </div>
-    </div>
-    <div class="temoignage">
-      <div class="temoignage-stars">
-        <span class="temoignage-star">★</span><span class="temoignage-star">★</span><span class="temoignage-star">★</span><span class="temoignage-star">★</span><span class="temoignage-star">★</span>
-      </div>
-      <p class="temoignage-text">"Le podcast m'accompagne partout. Chaque épisode me donne envie de me bouger et d'aller chercher mes rêves."</p>
-      <div class="temoignage-author">
-        <div class="temoignage-avatar" style="background:#B8A090"></div>
-        <div>
-          <p class="temoignage-name">Léa</p>
-          <p class="temoignage-detail">41 ans · Communauté</p>
-        </div>
-      </div>
-    </div>
+  <div class="fade-up">
+    <details><summary>Comment se déroule le coaching ?</summary><p>Les séances ont lieu en visioconférence, en individuel, à ton rythme. Tout commence par une séance découverte gratuite de 30 minutes, sans engagement : on fait connaissance, tu me dis où tu en es et ce que tu cherches.</p></details>
+    <details><summary>Le coaching sport est-il adapté au lipoedème ?</summary><p>Oui. Je vis moi-même avec le lipoedème et j'adapte chaque séance à ton corps. Le coaching accompagne ta démarche, il ne remplace pas un suivi médical.</p></details>
+    <details><summary>Comment recevoir l'e-book ?</summary><p>L'e-book est un guide PDF à 24,90&nbsp;€, vendu sur Payhip. Tu le reçois par e-mail immédiatement après le paiement.</p></details>
+    <details><summary>Je ne suis pas sportive du tout, c'est pour moi ?</summary><p>Surtout pour toi. Ici, pas de corps parfait à atteindre ni de niveau à avoir : on part de là où tu es.</p></details>
+    <details><summary>Comment rejoindre la communauté ?</summary><p>Tu peux nous suivre sur Instagram (@borntoshine.life) et réserver ta séance découverte gratuite pour qu'on se rencontre.</p></details>
   </div>
 </section>
 
@@ -643,7 +650,7 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
   <div class="coaching-cta fade-up">
     <h3 class="coaching-cta-title">Tu ne sais pas par où commencer ?</h3>
     <p class="coaching-cta-sub">Commence par une séance découverte GRATUITE de 30 min. Aucun engagement — juste une conversation pour se rencontrer.</p>
-    <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" class="btn-main">Réserver ma séance découverte gratuite</a>
+    <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-main">Réserver ma séance découverte gratuite</a>
   </div>
 </section>
 
@@ -674,7 +681,7 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
     </ul>
     <div class="ebook-buy">
       <div class="ebook-price">24,90 €<small>Paiement sécurisé</small></div>
-      <a href="https://payhip.com/b/myS5l" target="_blank" class="btn-main">Acheter l'e-book</a>
+      <a href="https://payhip.com/b/myS5l" target="_blank" rel="noopener" class="btn-main">Acheter l'e-book</a>
     </div>
     <p class="ebook-note">Livraison instantanée par e-mail après paiement · Paiement CB sécurisé</p>
   </div>
@@ -757,8 +764,8 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
     <h2 class="cta-grande-title">Rejoins la tribu<br><em>Born to Shine.</em></h2>
     <p class="cta-grande-body">Ta première séance découverte est GRATUITE. Aucun engagement. Juste une conversation entre femmes, pour voir si on est faites pour avancer ensemble.</p>
     <div class="cta-grande-actions">
-      <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" class="btn-white">Je réserve ma séance gratuite</a>
-      <a href="https://instagram.com/melissacarillo" target="_blank" class="btn-outline-white">Suivre @melissacarillo</a>
+      <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-white">Je réserve ma séance gratuite</a>
+      <a href="https://instagram.com/melissacarillo" target="_blank" rel="noopener" class="btn-outline-white">Suivre @melissacarillo</a>
     </div>
   </div>
 </section>
@@ -789,20 +796,22 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
       <input type="hidden" name="redirect" value="https://borntoshineofficial.com/merci.html">
       <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
     <div class="form-group">
-      <label>Prénom</label>
-      <input type="text" name="prénom" placeholder="Ton prénom">
+      <label for="f-nom">Prénom</label>
+      <input id="f-nom" type="text" name="prénom" autocomplete="given-name" required placeholder="Ton prénom">
     </div>
     <div class="form-group">
-      <label>Email</label>
-      <input type="email" name="email" placeholder="ton@email.com">
+      <label for="f-email">Email</label>
+      <input id="f-email" type="email" name="email" autocomplete="email" required placeholder="ton@email.com">
     </div>
     <div class="form-group">
-      <label>Message</label>
-      <textarea rows="5" name="message" placeholder="Dis-moi ce qui t'amène..."></textarea>
+      <label for="f-msg">Message</label>
+      <textarea id="f-msg" rows="5" name="message" required placeholder="Dis-moi ce qui t'amène..."></textarea>
     </div>
     <button type="submit" class="btn-submit">Envoyer mon message</button>
+    <p class="note">En envoyant ce message, tu acceptes que tes informations servent uniquement à te répondre. Voir la <a href="mentions-legales.html#confidentialite" style="color:inherit">politique de confidentialité</a>.</p>
   </form>
 </section>
+</main>
 
 <!-- FOOTER -->
 <footer>
@@ -811,8 +820,8 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
       <span class="footer-brand-name">Born to Shine</span>
       <p class="footer-tagline">Le cri de la liberté. Par Melissa Carillo, coach sport & mindset. Une communauté de femmes qui brillent ensemble.</p>
       <div class="footer-social">
-        <a href="https://instagram.com/melissacarillo" title="Instagram">ig</a>
-        <a href="https://instagram.com/borntoshine.life" title="Born to Shine">🌟</a>
+        <a href="https://instagram.com/melissacarillo" title="Instagram @melissacarillo" aria-label="Instagram de Melissa">ig</a>
+        <a href="https://instagram.com/borntoshine.life" title="Instagram Born to Shine" aria-label="Instagram Born to Shine">🌟</a>
       </div>
     </div>
     <div>
@@ -822,6 +831,7 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
         <li><a href="#apropos">À propos</a></li>
         <li><a href="#coaching">Coaching</a></li>
         <li><a href="#ebook">E-book</a></li>
+        <li><a href="#faq">FAQ</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
@@ -836,7 +846,7 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
       <span class="footer-col-title">Légal</span>
       <ul class="footer-links">
         <li><a href="mentions-legales.html">Mentions légales</a></li>
-        <li><a href="#">CGV</a></li>
+        <li><a href="cgv.html">CGV</a></li>
         <li><a href="mentions-legales.html#confidentialite">Confidentialité</a></li>
       </ul>
     </div>
@@ -844,26 +854,24 @@ footer{background:var(--dark);padding:5rem 5vw 2.5rem}
   <div class="footer-bottom">
     <p class="footer-copy">© 2026 Born to Shine — Melissa Carillo. SIRET 80089065900041</p>
     <div class="footer-legal">
-      <a href="#">borntoshineofficial.com</a>
-      <a href="#">Marseille, France</a>
+      <a href="https://borntoshineofficial.com/">borntoshineofficial.com</a>
+      <a href="https://instagram.com/borntoshine.life" rel="noopener">@borntoshine.life</a>
     </div>
   </div>
 </footer>
 
 <script>
 window.addEventListener('scroll', () => {
-  document.getElementById('nav').style.boxShadow =
-    window.scrollY > 20 ? '0 2px 24px rgba(26,17,13,0.06)' : 'none';
-});
+  document.getElementById('nav').style.boxShadow = window.scrollY > 20 ? '0 2px 24px rgba(26,17,13,0.06)' : 'none';
+}, {passive:true});
 const observer = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      e.target.classList.add('visible');
-      observer.unobserve(e.target);
-    }
-  });
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
 }, { threshold: 0.12 });
 document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+// menu mobile
+const mb=document.getElementById('menuBtn'),nl=document.getElementById('navLinks');
+mb.addEventListener('click',()=>{const o=nl.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')});
+nl.addEventListener('click',e=>{if(e.target.tagName==='A'){nl.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
 </script>
 </body>
 </html>
