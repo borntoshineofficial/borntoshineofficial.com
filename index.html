@@ -35,7 +35,7 @@
 {"@type":"Question","name":"Est-ce pour moi si je n'ai pas de lipœdème ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Born to Shine s'adresse à toutes les femmes, avec ou sans lipœdème, sportives ou non : que tu cherches de la motivation, de la confiance en soi ou un accompagnement au quotidien. Si ta situation demande un suivi médical ou psychologique, Mélissa t'orientera vers un professionnel de santé."}},
 {"@type":"Question","name":"Je ne suis pas sportive du tout, est-ce pour moi ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Il n'y a pas de niveau à avoir ni de corps parfait à atteindre : on part de là où tu es."}},
 {"@type":"Question","name":"Qu'est-ce qui rend l'accompagnement de Mélissa différent ?","acceptedAnswer":{"@type":"Answer","text":"Mélissa ne travaille pas que ton corps : elle accompagne le corps et l'esprit ensemble (posture, respiration, réalignement, confiance) et s'adapte à ta vie, à ton histoire et à ce que tu veux construire. Pas de baguette magique : un accompagnement humain, sans jugement, à ton rythme."}},
-{"@type":"Question","name":"Combien coûte un coaching ?","acceptedAnswer":{"@type":"Answer","text":"Un coaching seul coûte 99 € par mois pour le sport, 89 € pour la nutrition et 129 € pour le mental et la confiance. Les duos vont de 165 à 199 € par mois et la formule complète Born to Shine (sport, nutrition et mental) coûte 249 € par mois. Les formules mensuelles sont sans engagement de durée. Une séance seule de 60 minutes coûte 100 €."}},
+{"@type":"Question","name":"Combien coûte un coaching ?","acceptedAnswer":{"@type":"Answer","text":"Un coaching seul coûte, avec 1 visio par mois, 99 € pour le sport, 89 € pour la nutrition et 129 € pour le mental et la confiance ; avec 2 visios minimum par mois : 149 €, 139 € et 179 €. Les duos (2 visios minimum) vont de 199 à 229 € par mois et la formule complète Born to Shine (sport, nutrition et mental, 1 visio par semaine) coûte 299 € par mois. Les séances en présentiel à Marseille coûtent 90 € la séance jusqu'en juin 2027. Les formules mensuelles sont sans engagement de durée. Une séance seule de 60 minutes coûte 100 €."}},
 {"@type":"Question","name":"Comment recevoir l'e-book sur le lipœdème ?","acceptedAnswer":{"@type":"Answer","text":"L'e-book est un guide PDF vendu 24,90 € sur Payhip. Il est envoyé par e-mail immédiatement après le paiement."}},
 {"@type":"Question","name":"Comment contacter Mélissa ?","acceptedAnswer":{"@type":"Answer","text":"Via le formulaire du site, par e-mail à carillo.melissa@gmail.com ou sur Instagram @melissacarillo."}}
 ]}
@@ -448,6 +448,13 @@ main#contenu{padding-top:70px}
 .tarif-desc{font-size:.82rem;color:var(--mid);line-height:1.65;margin-bottom:1.4rem}
 .tarif-price{font-family:'Cormorant Garamond',serif;font-size:2.7rem;font-weight:300;line-height:1;color:var(--dark)}
 .tarif-price small{font-family:'DM Sans',sans-serif;font-size:.66rem;color:var(--soft);letter-spacing:.14em;margin-left:.5rem;font-weight:400}
+.tarif-opts{display:flex;flex-direction:column;gap:.2rem;margin:1.2rem 0 1.5rem}
+.tarif-opt{border-top:1px solid var(--light);padding-top:.9rem;margin-top:.5rem}
+.tarif-opt-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.tarif-opt-label{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);line-height:1.5}
+.tarif-opt-price{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--dark);font-weight:300;white-space:nowrap}
+.tarif-opt-price small{font-family:'DM Sans',sans-serif;font-size:.55rem;letter-spacing:.14em;color:var(--soft);margin-left:.3rem}
+.tarif-opt .tarif-3m{margin:.5rem 0 0;padding-top:0;border-top:0;font-size:.76rem}
 .tarif-3m{font-size:.8rem;color:var(--mid);margin:1rem 0 1.5rem;line-height:1.7;padding-top:.9rem;border-top:1px solid var(--light)}
 .tarif-3m s{color:var(--soft)}
 .tarif-3m b{color:var(--terra);font-weight:500;font-size:1.05rem}
@@ -737,7 +744,7 @@ main#contenu{padding-top:70px}
       <span class="section-kicker">Coaching</span>
       <h2 class="section-h">Un accompagnement<br><em>taillé pour toi.</em></h2>
     </div>
-    <p class="section-p">Sur mesure, en visio, avec Mélissa. Un accompagnement qui s'adapte à ta vie, à ton histoire et à ce que tu veux construire — et pas l'inverse.</p>
+    <p class="section-p">Sur mesure, en visio avec Mélissa, et en présentiel à Marseille jusqu'en juin. Un accompagnement qui s'adapte à ta vie, à ton histoire et à ce que tu veux construire — et pas l'inverse.</p>
   </div>
   <div class="coaching-grid fade-up">
     <div class="coaching-card">
@@ -748,8 +755,8 @@ main#contenu{padding-top:70px}
         <li>Programme personnalisé et adapté</li>
         <li>Coaching adapté au lipoedème</li>
         <li>Posture, respiration et réalignement</li>
-        <li>1 bilan en visio individuelle par mois</li>
-        <li>Suivi par messages entre les bilans</li>
+        <li>1 ou 2 visios individuelles par mois, selon ta formule</li>
+        <li>Suivi par messages entre les visios</li>
         <li>Ressources exclusives</li>
       </ul>
       <a href="/coaching-sport.html" class="btn-ghost coaching-more">Découvrir le coaching sport</a>
@@ -762,7 +769,7 @@ main#contenu{padding-top:70px}
         <li>Croyances limitantes</li>
         <li>Confiance en soi</li>
         <li>Plan d'action de vie</li>
-        <li>1 séance individuelle en visio par mois</li>
+        <li>1 ou 2 séances individuelles en visio par mois, selon ta formule</li>
         <li>Messages entre les séances</li>
       </ul>
       <a href="/coaching-mindset.html" class="btn-ghost coaching-more">Découvrir le coaching mindset</a>
@@ -775,7 +782,7 @@ main#contenu{padding-top:70px}
         <li>Rééquilibrage sans régime</li>
         <li>Plan d'habitudes alimentaires personnalisé</li>
         <li>Recettes adaptées</li>
-        <li>1 bilan en visio par mois et suivi progressif</li>
+        <li>1 ou 2 visios par mois, selon ta formule, et suivi progressif</li>
       </ul>
       <a href="/coaching-nutrition.html" class="btn-ghost coaching-more">Découvrir le coaching nutrition</a>
     </div>
@@ -793,7 +800,7 @@ main#contenu{padding-top:70px}
   <div class="tarifs-header fade-up">
     <span class="section-kicker">Tarifs</span>
     <h2 class="section-h" id="h-tarifs">Choisis ta formule.<br><em>Combine si tu veux.</em></h2>
-    <p class="section-p">Chaque coaching existe seul, en duo ou en formule complète. Les formules mensuelles sont sans engagement de durée. Tu choisis avec Mélissa pendant la séance découverte : rien n'est facturé avant.</p>
+    <p class="section-p">Chaque coaching existe seul, en duo ou en formule complète. Les formules mensuelles sont sans engagement de durée : 1 visio par mois pour un suivi léger, 2 visios minimum pour un vrai suivi, et 1 visio par semaine avec la formule complète. Tu choisis avec Mélissa pendant la séance découverte : rien n'est facturé avant.</p>
   </div>
 
   <div class="launch fade-up promo-only">
@@ -814,48 +821,66 @@ main#contenu{padding-top:70px}
   <div class="tarif-grid fade-up">
       <div class="tarif-card">
         <h4>Sport</h4>
-        <p class="tarif-desc">Programme personnalisé, suivi par messages et 1 bilan en visio par mois.</p>
-        <p class="tarif-price">99&nbsp;€<small>/ MOIS</small></p>
-        <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>267&nbsp;€</s> <b>187&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>267&nbsp;€</b></span></p>
+        <p class="tarif-desc">Programme personnalisé, suivi par messages et visios individuelles avec Mélissa.</p>
+        <div class="tarif-opts">
+        <div class="tarif-opt"><div class="tarif-opt-top"><span class="tarif-opt-label">1 visio par mois</span><span class="tarif-opt-price">99&nbsp;€<small>/ MOIS</small></span></div>
+          <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>267&nbsp;€</s> <b>187&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>267&nbsp;€</b></span></p></div>
+        <div class="tarif-opt"><div class="tarif-opt-top"><span class="tarif-opt-label">2 visios minimum par mois</span><span class="tarif-opt-price">149&nbsp;€<small>/ MOIS</small></span></div>
+          <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>402&nbsp;€</s> <b>281&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>402&nbsp;€</b></span></p></div>
+        </div>
         <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-ghost">Choisir cette formule</a>
       </div>
       <div class="tarif-card">
         <h4>Nutrition</h4>
-        <p class="tarif-desc">Accompagnement alimentaire sans régime, suivi par messages et 1 bilan en visio par mois.</p>
-        <p class="tarif-price">89&nbsp;€<small>/ MOIS</small></p>
-        <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>239&nbsp;€</s> <b>167&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>239&nbsp;€</b></span></p>
+        <p class="tarif-desc">Accompagnement alimentaire sans régime, suivi par messages et visios individuelles.</p>
+        <div class="tarif-opts">
+        <div class="tarif-opt"><div class="tarif-opt-top"><span class="tarif-opt-label">1 visio par mois</span><span class="tarif-opt-price">89&nbsp;€<small>/ MOIS</small></span></div>
+          <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>239&nbsp;€</s> <b>167&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>239&nbsp;€</b></span></p></div>
+        <div class="tarif-opt"><div class="tarif-opt-top"><span class="tarif-opt-label">2 visios minimum par mois</span><span class="tarif-opt-price">139&nbsp;€<small>/ MOIS</small></span></div>
+          <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>375&nbsp;€</s> <b>263&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>375&nbsp;€</b></span></p></div>
+        </div>
         <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-ghost">Choisir cette formule</a>
       </div>
       <div class="tarif-card">
         <h4>Mental &amp; confiance</h4>
-        <p class="tarif-desc">1 séance individuelle de 60&nbsp;min par mois, et des messages entre les séances.</p>
-        <p class="tarif-price">129&nbsp;€<small>/ MOIS</small></p>
-        <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>349&nbsp;€</s> <b>244&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>349&nbsp;€</b></span></p>
+        <p class="tarif-desc">Des séances individuelles de 60&nbsp;min et des messages entre les séances.</p>
+        <div class="tarif-opts">
+        <div class="tarif-opt"><div class="tarif-opt-top"><span class="tarif-opt-label">1 visio par mois</span><span class="tarif-opt-price">129&nbsp;€<small>/ MOIS</small></span></div>
+          <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>349&nbsp;€</s> <b>244&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>349&nbsp;€</b></span></p></div>
+        <div class="tarif-opt"><div class="tarif-opt-top"><span class="tarif-opt-label">2 visios minimum par mois</span><span class="tarif-opt-price">179&nbsp;€<small>/ MOIS</small></span></div>
+          <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>483&nbsp;€</s> <b>338&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>483&nbsp;€</b></span></p></div>
+        </div>
         <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-ghost">Choisir cette formule</a>
       </div>
   </div>
 
-  <h3 class="tarifs-group fade-up">Deux coachings <small>environ 12&nbsp;% moins cher que séparément</small></h3>
+  <h3 class="tarifs-group fade-up">Deux coachings <small>environ 30&nbsp;% moins cher que séparément</small></h3>
   <div class="tarif-grid fade-up">
       <div class="tarif-card">
         <h4>Sport + Nutrition</h4>
         <p class="tarif-desc">Bouger et mieux manger, avec un suivi qui tient les deux ensemble.</p>
-        <p class="tarif-price">165&nbsp;€<small>/ MOIS</small></p>
-        <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>445&nbsp;€</s> <b>312&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>445&nbsp;€</b></span></p>
+        <div class="tarif-opts">
+        <div class="tarif-opt"><div class="tarif-opt-top"><span class="tarif-opt-label">2 visios minimum par mois</span><span class="tarif-opt-price">199&nbsp;€<small>/ MOIS</small></span></div>
+          <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>537&nbsp;€</s> <b>376&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>537&nbsp;€</b></span></p></div>
+        </div>
         <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-ghost">Choisir cette formule</a>
       </div>
       <div class="tarif-card">
         <h4>Sport + Mental</h4>
         <p class="tarif-desc">Un corps qui avance, une tête qui suit.</p>
-        <p class="tarif-price">199&nbsp;€<small>/ MOIS</small></p>
-        <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>539&nbsp;€</s> <b>377&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>539&nbsp;€</b></span></p>
+        <div class="tarif-opts">
+        <div class="tarif-opt"><div class="tarif-opt-top"><span class="tarif-opt-label">2 visios minimum par mois</span><span class="tarif-opt-price">229&nbsp;€<small>/ MOIS</small></span></div>
+          <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>618&nbsp;€</s> <b>433&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>618&nbsp;€</b></span></p></div>
+        </div>
         <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-ghost">Choisir cette formule</a>
       </div>
       <div class="tarif-card">
         <h4>Nutrition + Mental</h4>
         <p class="tarif-desc">Ton rapport à l'assiette et à toi-même, au même rythme.</p>
-        <p class="tarif-price">189&nbsp;€<small>/ MOIS</small></p>
-        <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>509&nbsp;€</s> <b>356&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>509&nbsp;€</b></span></p>
+        <div class="tarif-opts">
+        <div class="tarif-opt"><div class="tarif-opt-top"><span class="tarif-opt-label">2 visios minimum par mois</span><span class="tarif-opt-price">219&nbsp;€<small>/ MOIS</small></span></div>
+          <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>591&nbsp;€</s> <b>414&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>591&nbsp;€</b></span></p></div>
+        </div>
         <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-ghost">Choisir cette formule</a>
       </div>
   </div>
@@ -865,28 +890,36 @@ main#contenu{padding-top:70px}
     <div>
       <span class="launch-kicker">Formule complète</span>
       <h4>Born <em>to</em> Shine</h4>
-      <p class="tarif-feature-sub">Sport, nutrition et mental réunis, avec 2 rendez-vous en visio chaque mois.</p>
+      <p class="tarif-feature-sub">Sport, nutrition et mental réunis, avec 1 visio chaque semaine. Notre formule la plus complète.</p>
       <ul>
         <li>Programme sport personnalisé</li>
         <li>Accompagnement alimentaire sans régime</li>
         <li>Coaching mental et confiance en soi</li>
-        <li>2 rendez-vous en visio par mois</li>
-        <li>Suivi par messages entre les rendez-vous</li>
+        <li>1 visio par semaine (4 par mois)</li>
+        <li>Suivi par messages entre les visios</li>
+        <li>Le Cercle Born to Shine inclus dès son ouverture</li>
       </ul>
     </div>
     <div class="tarif-feature-buy">
-      <p class="tarif-price">249&nbsp;€<small>/ MOIS</small></p>
-      <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>669&nbsp;€</s> <b>468&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>669&nbsp;€</b></span></p>
+      <p class="tarif-price">299&nbsp;€<small>/ MOIS</small></p>
+      <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>807&nbsp;€</s> <b>565&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>807&nbsp;€</b></span></p>
       <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-white">Choisir la formule complète</a>
-      <p class="tarif-feature-note">Environ 21&nbsp;% moins cher que les trois coachings séparés.</p>
+      <p class="tarif-feature-note">Les trois coachings séparés (2 visios chacun) coûteraient 467&nbsp;€ par mois.</p>
     </div>
   </div>
 
-  <h3 class="tarifs-group fade-up">À la séance <small>sans abonnement</small></h3>
+<h3 class="tarifs-group fade-up">À la séance <small>sans abonnement</small></h3>
   <div class="tarif-grid fade-up">
     <div class="tarif-card"><h4>Séance seule</h4><p class="tarif-desc">1 séance individuelle de 60&nbsp;min en visio, sur le sujet de ton choix.</p><p class="tarif-price">100&nbsp;€</p></div>
     <div class="tarif-card"><h4>Pack 5 séances</h4><p class="tarif-desc">5 séances de 60&nbsp;min, à utiliser en 6&nbsp;mois. Soit 90&nbsp;€ la séance.</p><p class="tarif-price">450&nbsp;€</p></div>
     <div class="tarif-card"><h4>Pack 10 séances</h4><p class="tarif-desc">10 séances de 60&nbsp;min, à utiliser en 6&nbsp;mois. Soit 80&nbsp;€ la séance.</p><p class="tarif-price">800&nbsp;€</p></div>
+  </div>
+
+  <h3 class="tarifs-group fade-up">En présentiel <small>à Marseille, jusqu'en juin 2027</small></h3>
+  <div class="tarif-grid fade-up">
+    <div class="tarif-card"><h4>Séance en présentiel</h4><p class="tarif-desc">1 séance individuelle de 60&nbsp;min avec Mélissa, à Marseille. Places limitées.</p><p class="tarif-price">90&nbsp;€</p></div>
+    <div class="tarif-card"><h4>Pack 5 séances en présentiel</h4><p class="tarif-desc">5 séances de 60&nbsp;min à Marseille, à utiliser avant le 30&nbsp;juin 2027. Soit 80&nbsp;€ la séance.</p><p class="tarif-price">400&nbsp;€</p></div>
+    <div class="tarif-card"><h4>Avec une formule</h4><p class="tarif-desc">Tu es à Marseille ? Une séance en présentiel peut remplacer une visio de ta formule. À voir ensemble, au cas par cas.</p><a href="#contact" class="btn-ghost" style="margin-top:1rem">Me renseigner</a></div>
   </div>
 
   <div class="cercle fade-up">
@@ -1018,7 +1051,7 @@ main#contenu{padding-top:70px}
     <details><summary>Comment se déroule le coaching ?</summary><p>Les séances ont lieu en visioconférence, en individuel, à ton rythme. Tout commence par une séance découverte de 30 minutes, gratuite et sans engagement : on fait connaissance, tu me dis où tu en es et ce que tu cherches.</p></details>
     <details><summary>Le coaching sport est-il adapté au lipoedème ?</summary><p>Oui. Je vis moi-même avec le lipoedème et j'adapte chaque séance à ton corps. Le coaching accompagne ta démarche, il ne remplace pas un suivi médical.</p></details>
     <details><summary>Qu'est-ce qui rend l'accompagnement de Mélissa différent ?</summary><p>Mélissa ne travaille pas que ton corps : elle accompagne le corps et l'esprit ensemble (posture, respiration, réalignement, confiance) et s'adapte à ta vie, à ton histoire et à ce que tu veux construire. Pas de baguette magique : un accompagnement humain, sans jugement, à ton rythme.</p></details>
-    <details><summary>Combien coûte un coaching ?</summary><p>Un coaching seul : <strong>99&nbsp;€/mois</strong> pour le sport, <strong>89&nbsp;€/mois</strong> pour la nutrition, <strong>129&nbsp;€/mois</strong> pour le mental et la confiance. Les duos vont de 165 à 199&nbsp;€/mois, et la formule complète <strong>Born to Shine</strong> coûte 249&nbsp;€/mois. Les formules mensuelles sont sans engagement de durée, et une séance seule de 60&nbsp;min coûte 100&nbsp;€. <a href="#tarifs" style="color:var(--terra)">Voir tous les tarifs</a>.</p></details>
+    <details><summary>Combien coûte un coaching ?</summary><p>Un coaching seul : <strong>99&nbsp;€/mois</strong> pour le sport, <strong>89&nbsp;€/mois</strong> pour la nutrition, <strong>129&nbsp;€/mois</strong> pour le mental et la confiance avec 1 visio par mois, et <strong>149, 139 et 179&nbsp;€/mois</strong> avec 2 visios minimum. Les duos (2 visios minimum) vont de 199 à 229&nbsp;€/mois, et la formule complète <strong>Born to Shine</strong>, avec 1 visio par semaine, coûte 299&nbsp;€/mois. En présentiel à Marseille (jusqu'en juin 2027) : 90&nbsp;€ la séance. Les formules mensuelles sont sans engagement de durée, et une séance seule de 60&nbsp;min coûte 100&nbsp;€. <a href="#tarifs" style="color:var(--terra)">Voir tous les tarifs</a>.</p></details>
     <details><summary>Comment recevoir l'e-book ?</summary><p>L'e-book est un guide PDF à 24,90&nbsp;€, vendu sur Payhip. Tu le reçois par e-mail immédiatement après le paiement.</p></details>
     <details><summary>Est-ce pour moi si je n'ai pas de lipœdème ?</summary><p>Oui. Born to Shine s'adresse à toutes les femmes, avec ou sans lipœdème, sportives ou non : que tu cherches de la motivation, de la confiance en soi ou un accompagnement au quotidien. Si ta situation demande un suivi médical ou psychologique, Mélissa t'orientera vers un professionnel de santé.</p></details>
     <details><summary>Je ne suis pas sportive du tout, c'est pour moi ?</summary><p>Surtout pour toi. Ici, pas de corps parfait à atteindre ni de niveau à avoir : on part de là où tu es.</p></details>
