@@ -471,6 +471,7 @@ main#contenu{padding-top:70px}
 .offre-other a:hover{background:var(--terra);color:var(--white)}
 @media(max-width:960px){.offre-hero,.offre-body,.offre-price,.offre-faq{grid-template-columns:1fr;gap:2.5rem;padding-top:3.5rem;padding-bottom:3.5rem}.offre-hero-img{aspect-ratio:16/11}}
 
+.ask-btn{position:fixed;right:1rem;bottom:1rem;z-index:90;background:var(--terra);color:var(--white);padding:.85rem 1.3rem;border-radius:100px;font-size:.8rem;text-decoration:none;box-shadow:0 6px 24px rgba(26,17,13,.25)}
 </style>
 </head>
 <body>
@@ -484,12 +485,12 @@ main#contenu{padding-top:70px}
     <li><a href="/#coaching">Coaching</a></li>
     <li><a href="/#tarifs">Tarifs</a></li>
     <li><a href="/#ebook">E-book</a></li>
-    <li><a href="/#contact">Contact</a></li>
+    <li><a href="/#contact">Pose ta question</a></li>
     <li><a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="nav-btn">Commencer</a></li>
   </ul>
 </nav>
 <main id="contenu">
-<div class="promo-bar promo-only"><strong>Offre de rentrée · janvier 2027</strong> −30&nbsp;% sur toutes les formules 3&nbsp;mois <a href="/#tarifs">Voir l'offre →</a></div>
+<div class="promo-bar promo-only"><strong>Tarif de lancement · janvier 2027</strong> sur les formules 3&nbsp;mois en visio <a href="/#tarifs">Voir l'offre →</a></div>
 <section class="offre-hero">
   <div>
     <p class="offre-crumb"><a href="/">Accueil</a> › <a href="/#coaching">Coaching</a> › Sport</p>
@@ -513,7 +514,7 @@ main#contenu{padding-top:70px}
   <div>
     <span class="section-kicker">Ce qui est inclus</span>
     <h2 class="section-h">Ce que tu <em>trouves ici.</em></h2>
-    <ul class="offre-list"><li>Un programme personnalisé, ajusté selon tes retours</li><li>Des mouvements adaptés au lipœdème</li><li>Un travail sur la posture, la respiration et le réalignement</li><li>1 ou 2 visios individuelles par mois, selon ta formule</li><li>Un suivi par messages entre les bilans</li><li>Des ressources exclusives</li></ul>
+    <ul class="offre-list"><li>Un programme personnalisé, ajusté selon tes retours</li><li>Des mouvements adaptés au lipœdème</li><li>Un travail sur la posture, la respiration et le réalignement</li><li>Des séances adaptées si tu vis avec une scoliose ou une arthrodèse, avec l'accord de ton médecin</li><li>1 ou 2 visios individuelles de 45 min à 1 h par mois, selon ta formule</li><li>Un suivi par messages entre les bilans</li><li>Des ressources exclusives</li></ul>
   </div>
 </section>
 
@@ -529,15 +530,15 @@ main#contenu{padding-top:70px}
   <div>
     <span class="section-kicker" style="color:var(--gold)">Tarif</span>
     <h2>Simple et <em>sans engagement.</em></h2>
-    <p class="small">Le coaching sport seul, en 1 ou 2 visios par mois. Tu veux le combiner avec la nutrition ou le mental ? On en parle pendant la séance découverte.</p>
+    <p class="small">Le coaching sport seul, en 1 ou 2 visios par mois. Tu veux le combiner avec le mental ? On en parle pendant la séance découverte.</p>
   </div>
   <div>
     <p class="tarif-price">99&nbsp;€<small>/ MOIS · 1 VISIO</small></p>
-    <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>267&nbsp;€</s> <b>187&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>267&nbsp;€</b></span></p>
+    <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><b>187&nbsp;€</b> <em>jusqu’au 31 janvier, puis 267&nbsp;€</em></span><span class="promo-off"><b>267&nbsp;€</b></span></p>
     <p class="tarif-price" style="margin-top:1.4rem">129&nbsp;€<small>/ MOIS · 2 VISIOS MINIMUM</small></p>
-    <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><s>348&nbsp;€</s> <b>244&nbsp;€</b> <em>(−30&nbsp;%)</em></span><span class="promo-off"><b>348&nbsp;€</b></span></p>
+    <p class="tarif-3m">3 mois d'un coup : <span class="promo-only"><b>244&nbsp;€</b> <em>jusqu’au 31 janvier, puis 348&nbsp;€</em></span><span class="promo-off"><b>348&nbsp;€</b></span></p>
     <a href="https://calendly.com/borntoshinelife/seance-decouverte-30-min" target="_blank" rel="noopener" class="btn-white">Commencer par une séance découverte</a>
-    <p class="small" style="font-size:.7rem;opacity:.6;margin-top:1rem">Prix en euros, toutes taxes comprises. Formule mensuelle sans engagement de durée.<span class="promo-only"> Offre de rentrée : −30&nbsp;% sur la formule 3&nbsp;mois souscrite du 1er au 31 janvier 2027.</span></p>
+    <p class="small" style="font-size:.7rem;opacity:.6;margin-top:1rem">Prix en euros, toutes taxes comprises. Formule mensuelle sans engagement de durée.<span class="promo-only"> Tarif de lancement de la formule 3&nbsp;mois valable du 1er au 31 janvier 2027.</span></p>
   </div>
 </section>
 
@@ -552,8 +553,9 @@ main#contenu{padding-top:70px}
 
 <section class="offre-other">
   <span class="section-kicker">À découvrir aussi</span>
-  <ul><li><a href="/coaching-nutrition.html">Coaching nutrition</a></li><li><a href="/coaching-mindset.html">Coaching mindset</a></li><li><a href="/formule-born-to-shine.html">Formule complète</a></li></ul>
+  <ul><li><a href="/coaching-mindset.html">Coaching mindset</a></li><li><a href="/formule-born-to-shine.html">Formule complète</a></li></ul>
 </section>
+<a href="/#contact" class="ask-btn">Pose-moi ta question</a>
 </main>
 <footer>
   <div class="footer-top">
@@ -574,7 +576,7 @@ main#contenu{padding-top:70px}
         <li><a href="/#tarifs">Tarifs</a></li>
         <li><a href="/#ebook">E-book</a></li>
         <li><a href="/#faq">FAQ</a></li>
-        <li><a href="/#contact">Contact</a></li>
+        <li><a href="/#contact">Pose ta question</a></li>
       </ul>
     </div>
     <div>
@@ -593,7 +595,7 @@ main#contenu{padding-top:70px}
       </ul>
     </div>
   </div>
-  <p class="footer-copy" style="margin-bottom:1.5rem;max-width:720px">Les accompagnements proposés (sport, nutrition, mindset) et l'e-book ne remplacent pas un avis, un diagnostic ou un suivi médical ou psychologique.</p>
+  <p class="footer-copy" style="margin-bottom:1.5rem;max-width:720px">Les accompagnements proposés (sport, mindset) et l'e-book ne remplacent pas un avis, un diagnostic ou un suivi médical ou psychologique.</p>
   <div class="footer-bottom">
     <p class="footer-copy">© 2026 Born to Shine — Mélissa Carillo. SIRET 80089065900041</p>
     <div class="footer-legal">
